@@ -1,7 +1,7 @@
 {
 "passwd":{
-	"url":"http://www.biobaselb.cn/index.php/admin/Login/index.html",
-	"input":"pwd/6000.txt",
+	"url":"http://www.XXX.com",
+	"input":"pwd.txt",
         "output":"result.txt",
         "timeout":5,
         "thread":5
